@@ -1,0 +1,11 @@
+{
+  "appId": "com.utl.admin",
+  "appName": "لوحة الإدارة",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": false
+  }
+}
